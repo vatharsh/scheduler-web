@@ -1,0 +1,38 @@
+{
+  "name": "scheduler-web",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "start": "ng serve",
+    "build": "ng build",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@angular/animations": "17.3.12",
+    "@angular/common": "17.3.12",
+    "@angular/compiler": "17.3.12",
+    "@angular/core": "17.3.12",
+    "@angular/forms": "17.3.12",
+    "@angular/platform-browser": "17.3.12",
+    "@angular/platform-browser-dynamic": "17.3.12",
+    "@angular/router": "17.3.12",
+    "@ionic/angular": "8.2.6",
+    "rxjs": "7.8.1",
+    "tslib": "2.6.2",
+    "zone.js": "0.14.4",
+    "@syncfusion/ej2-angular-schedule": "27.1.48",
+    "@syncfusion/ej2-base": "27.1.48",
+    "@syncfusion/ej2-angular-buttons": "27.1.48",
+    "@syncfusion/ej2-angular-calendars": "27.1.48",
+    "dayjs": "1.11.13"
+  },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "17.3.12",
+    "@angular/cli": "17.3.12",
+    "@angular/compiler-cli": "17.3.12",
+    "@types/jasmine": "5.1.4",
+    "@types/node": "20.14.10",
+    "eslint": "9.11.1",
+    "typescript": "5.4.5"
+  }
+}

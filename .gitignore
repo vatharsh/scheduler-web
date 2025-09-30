@@ -1,0 +1,18 @@
+# Node / Angular / Ionic
+node_modules/
+package-lock.json
+dist/
+www/
+platforms/
+plugins/
+coverage/
+*.log
+.DS_Store
+
+# Env
+src/environments/environment*.ts
+!src/environments/environment.example.ts
+
+# IDE
+.vscode/
+.idea/
